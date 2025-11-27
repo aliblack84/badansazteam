@@ -7,9 +7,9 @@ import "bootstrap"
 import "./assets/css/font-awesome.min.css"
 import "./assets/css/aos.css"
 import "./assets/css/tooplate-gymso-style.css"
-import '@fortawesome/fontawesome-free/css/all.css'
-import App from './App.vue'
+import '@fortawesome/fontawesome-free/css/all.css' 
 import router from './router'
+import App from './App.vue'
 
 const app = createApp(App)
 
